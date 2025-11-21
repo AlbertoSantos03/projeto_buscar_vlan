@@ -1,0 +1,14 @@
+# Virtualenv
+venv/
+.env/
+
+# Arquivos Python
+__pycache__/
+*.pyc
+
+# Banco de dados
+*.db
+
+# Arquivos temporários
+*.log
+

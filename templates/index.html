@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="stylesheet" href="/static/style.css">
+  <script src="/static/app.js" defer></script>
+  <link rel="icon" href="/static/barra-de-pesquisa.png" type="image/png">
+  <title>Buscador de VLAN</title>
+</head>
+<body>
+  <div class="container">
+    <div class="card">
+      <h1>Buscador de VLAN</h1>
+      <p class="sub">Digite o <strong>serial</strong> (ex.: <span class="mono">FHTT05fd53b8</span>) e clique em <em>Buscar</em> (<span class="mono">/items?serial=</span>). Se quiser buscar por <em>parte</em> do serial, ative "Busca parcial" (o app baixa e filtra no navegador).</p>
+      <div class="row">
+        <input id="serialInput" type="text" placeholder="Serial exato ou parcial"/>
+        <button id="btnSearch">Buscar</button>
+        <label title="Se marcado, baixa todos os itens e filtra por 'contém' (ignora maiúsculas/minúsculas)"><input type="checkbox" id="partialCk" /> Busca parcial</label>
+      </div>
+      <div class="row toolbar">
+        <span id="countPill" class="pill">0 resultados</span>
+        <a id="csvLink" href="#" download>Baixar CSV deste serial</a>
+      </div>
+      <div id="status" class="status"></div>
+      <div class="tableWrap">
+        <table>
+          <thead>
+            <tr>
+              <th>SLOT</th>
+              <th>PON</th>
+              <th>ID ONU</th>
+              <th>Porta</th>
+              <th>Modo VLAN</th>
+              <th>VLAN</th>
+              <th>Serial</th>
+            </tr>
+          </thead>
+          <tbody id="tbody"></tbody>
+        </table>
+  </div>
+</body>
+</html>
